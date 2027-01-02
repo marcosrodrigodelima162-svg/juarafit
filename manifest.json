@@ -1,0 +1,30 @@
+{
+  "name": "agachamais.com.br",
+  "short_name": "Agachamais",
+  "description": "Agachamento, corrida e pedal com ranking e descontos na sua cidade.",
+  "lang": "pt-BR",
+  "id": "/",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#d81d71",
+  "theme_color": "#d81d71",
+  "icons": [
+    {
+      "src": "icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icone-mascara-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
